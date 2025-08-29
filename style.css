@@ -1,0 +1,299 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #d3d3d3, #6a0dad); /* grey to purple */
+  color: #111;
+  line-height: 1.6;
+  transition: background 0.5s ease-in-out;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+header .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  height: 200px;              /* Increased from 100px to 150px */
+  max-width: 100%;
+  object-fit: contain;
+  margin-right: 30px;
+}
+
+nav ul li a {
+  font-weight: 500;
+}
+
+/* Hero */
+#hero {
+  text-align: center;
+  padding: 100px 30px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #222;
+}
+
+.hero-text {
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c2c2c;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-family: 'Georgia', serif;
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+.hero-divider {
+  width: 60px;
+  border: 2px solid #6a0dad;
+  margin: 20px auto;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  color: #444;
+  font-style: italic;
+}
+
+/* Sections */
+.content-section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.content-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Video */
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Store */
+.store-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.product {
+  text-align: center;
+}
+.product img {
+  height: 300px;          /* Bigger shirts */
+  width: auto;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #f0f0f0;
+  font-size: 14px;
+}
+.social-buttons {
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.yt-button, .ig-button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+.yt-button {
+  background-color: #ff0000;
+}
+.yt-button:hover {
+  background-color: #cc0000;
+}
+
+.ig-button {
+  background-color: #e1306c;
+}
+.ig-button:hover {
+  background-color: #c72e63;
+}
+/* Navigation Bar */
+.main-nav {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c2c2c;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background: #6a0dad;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #6a0dad;
+  background-color: rgba(106, 13, 173, 0.05);
+}
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 150px; /* or 200px based on your earlier size */
+  object-fit: contain;
+}
+
+.logo-accent {
+  width: 6px;
+  height: 60px;
+  background: linear-gradient(to bottom, #000, #999); /* black to gray */
+  border-radius: 4px;
+  animation: pulseAccent 2s infinite ease-in-out;
+}
+@keyframes pulseAccent {
+  0% { opacity: 0.6; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.2); }
+  100% { opacity: 0.6; transform: scaleY(1); }
+}
+header {
+  background: #fff;
+  padding: 30px 0;
+  border-bottom: 2px solid #000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.store-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.merch-card {
+  width: 240px;
+  background: #fff;
+  border: 2px solid #000;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.merch-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.merch-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.merch-card p {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111;
+}
+.buy-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #25D366;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.buy-button:hover {
+  background-color: #128C7E;
+}
